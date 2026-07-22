@@ -1,56 +1,39 @@
-# Welcome to your Expo app 👋
+# BFAR Konek
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+**BFAR Konek** is an internal, centralized administrative service portal designed exclusively for the personnel of the Bureau of Fisheries and Aquatic Resources (BFAR).
 
-## Get started
+By consolidating core administrative tools, request workflows, and organizational services into a single secure platform, BFAR Konek streamlines internal operations and improves service delivery across agency units.
 
-1. Install dependencies
+---
 
-   ```bash
-   npm install
-   ```
+## Access & Security Notice
 
-2. Start the app
+> **RESTRICTED ACCESS:** This system and its repository are intended strictly for authorized BFAR personnel, developers, and administrators. Unauthorized access, distribution, or reproduction of this software is strictly prohibited.
 
-   ```bash
-   npx expo start
-   ```
+---
 
-In the output, you'll find options to open the app in a
+## Core Capabilities
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+- **Centralized Dashboard:** Unified access point for agency-wide digital tools and internal services.
+- **Automated Service Requests:** End-to-end digital processing, routing, and approvals for internal applications.
+- **Real-time Status Tracking:** Complete transparency and history tracking for active administrative transactions.
+- **Notifications & Alerts:** Automated updates for pending approvals, administrative actions, and official advisories.
+- **Employee Portal:** Secure, individual management of personal administrative records and service details.
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+---
 
-## Get a fresh project
+## Deployment & System Requirements
 
-When you're ready, run:
+Access to this application is controlled through the agency's secure infrastructure.
 
-```bash
-npm run reset-project
-```
+- **Authentication:** Requires active BFAR enterprise credentials and multi-factor authentication (MFA).
+- **Environment:** Designed for official BFAR-issued or authorized devices connected via secure network protocols.
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+---
 
-### Other setup steps
+## Support & Internal Contact
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+For account provisioning, permission requests, or technical assistance regarding BFAR Konek:
 
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+- **Department:** Information and Communications Technology Unit (ICTU)
+- **Helpdesk:** Contact your regional or central IT administrator
