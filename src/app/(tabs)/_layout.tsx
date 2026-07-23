@@ -1,58 +1,105 @@
+import Ionicons from "@expo/vector-icons/Ionicons";
 import { Tabs } from "expo-router";
-import {
-    Bell,
-    BookOpen,
-    Home,
-    LayoutGrid,
-    ScanLine,
-} from "lucide-react-native";
+import { Pressable, StyleSheet, View } from "react-native";
 
-const TabsLayout = () => {
+export default function TabLayout() {
   return (
-    <Tabs screenOptions={{}}>
+    <Tabs
+      screenOptions={{
+        tabBarActiveTintColor: "blue",
+        tabBarButton: ({ ref, ...props }) => (
+          <Pressable {...props} android_ripple={null} />
+        ),
+      }}
+    >
       <Tabs.Screen
-        name="home"
+        name="index"
         options={{
           title: "Home",
-          tabBarIcon: ({ color, size }) => <Home size={size} color={color} />,
-        }}
-      />
-      <Tabs.Screen
-        name="account"
-        options={{
-          title: "Account",
-          tabBarIcon: ({ color, size }) => (
-            <BookOpen size={size} color={color} />
+          tabBarIcon: ({ color, size, focused }) => (
+            <Ionicons
+              size={16}
+              name={focused ? "home" : "home-outline"}
+              color={color}
+            />
           ),
         }}
       />
-      <Tabs.Screen
-        name="notification"
-        options={{
-          title: "Notification",
-          tabBarIcon: ({ color, size }) => (
-            <ScanLine size={size} color={color} />
-          ),
-        }}
-      />
-      <Tabs.Screen
-        name="scan"
-        options={{
-          title: "Scan",
-          tabBarIcon: ({ color, size }) => <Bell size={size} color={color} />,
-        }}
-      />
+
       <Tabs.Screen
         name="services"
         options={{
           title: "Services",
-          tabBarIcon: ({ color, size }) => (
-            <LayoutGrid size={size} color={color} />
+          tabBarIcon: ({ color, size, focused }) => (
+            <Ionicons
+              size={16}
+              name={focused ? "book" : "book-outline"}
+              color={color}
+            />
+          ),
+        }}
+      />
+
+      <Tabs.Screen
+        name="scan"
+        options={{
+          title: "Scan",
+          tabBarIcon: ({ focused }) => (
+            <View style={styles.floatingButton}>
+              <Ionicons
+                size={16}
+                name={focused ? "scan" : "scan-outline"}
+                color="#fff"
+              />
+            </View>
+          ),
+        }}
+      />
+
+      <Tabs.Screen
+        name="notification"
+        options={{
+          title: "Notification",
+          tabBarIcon: ({ color, size, focused }) => (
+            <Ionicons
+              size={16}
+              name={focused ? "notifications" : "notifications-outline"}
+              color={color}
+            />
+          ),
+        }}
+      />
+
+      <Tabs.Screen
+        name="account"
+        options={{
+          title: "Account",
+          tabBarIcon: ({ color, size, focused }) => (
+            <Ionicons
+              size={16}
+              name={focused ? "grid" : "grid-outline"}
+              color={color}
+            />
           ),
         }}
       />
     </Tabs>
   );
-};
+}
 
-export default TabsLayout;
+const styles = StyleSheet.create({
+  floatingButton: {
+    top: -18,
+    width: 56,
+    height: 56,
+    borderRadius: 28,
+    backgroundColor: "blue",
+    justifyContent: "center",
+    alignItems: "center",
+    shadowColor: "#000",
+    shadowOffset: { width: 0, height: 4 },
+    shadowOpacity: 0.3,
+    shadowRadius: 4,
+    elevation: 5,
+  },
+});

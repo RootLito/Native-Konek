@@ -1,11 +1,11 @@
 import { Text, View } from "react-native";
 
-const account = () => {
+const Account = () => {
   return (
     <View>
-      <Text>account</Text>
+      <Text>Account</Text>
     </View>
   );
 };
 
-export default account;
+export default Account;
