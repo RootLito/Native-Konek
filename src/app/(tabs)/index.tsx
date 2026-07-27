@@ -1,10 +1,13 @@
-import { Text, View } from "react-native";
+import { DockedSearchBar, Host } from "@expo/ui/jetpack-compose";
+import { useState } from "react";
 
 const index = () => {
+  const [query, setQuery] = useState("");
+
   return (
-    <View>
-      <Text>index</Text>
-    </View>
+    <Host matchContents>
+      <DockedSearchBar onQueryChange={setQuery} />
+    </Host>
   );
 };
 

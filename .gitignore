@@ -41,3 +41,9 @@ example
 # generated native folders
 /ios
 /android
+
+# Sensitive configuration and environment files
+google-services.json
+GoogleService-Info.plist
+firebase.tsx
+.env
